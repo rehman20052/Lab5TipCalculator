@@ -48,10 +48,10 @@ public class TipCalculatorController {
 
         // Bind the label text to show formatted percentage automatically
 =======
-        // 🔗 Bind slider value (0–30) to tipValueProperty (0–1)
+        // Bind slider value (0–30) to tipValueProperty (0–1)
         tipValueProperty.bind(tipPercentageSlider.valueProperty().divide(100.0));
 
-        // 🔗 Bind the label text to show formatted percentage automatically
+        // Bind the label text to show formatted percentage automatically
 >>>>>>> 850a575f38b5f2d190fa77fef69a51356c497417
         tipPercentageLabel.textProperty().bind(
                 Bindings.createStringBinding(
@@ -63,7 +63,7 @@ public class TipCalculatorController {
 <<<<<<< HEAD
         // Listen to text changes in amount field and slider value
 =======
-        // 👂 Listen to text changes in amount field and slider value
+        // Listen to text changes in amount field and slider value
 >>>>>>> 850a575f38b5f2d190fa77fef69a51356c497417
         amountTextField.textProperty().addListener((obs, oldVal, newVal) -> calculate());
         tipPercentageSlider.valueProperty().addListener((obs, oldVal, newVal) -> calculate());
